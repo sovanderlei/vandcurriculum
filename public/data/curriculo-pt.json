@@ -69,17 +69,33 @@
   "summary": "Profissional (Desenvolvedor e Analista) otimista, que gosta muito de interagir com outras pessoas. Trabalhar em equipe em busca dos melhores resultados e alcançar objetivos diários é o que me traz grande motivação e satisfação. Mais de 20 anos de experiência como Desenvolvedor e Analista em projetos com Java Spring Boot (MVC), Angular, React, JavaScript, jQuery, Bootstrap, PHP e C# Asp.net (MVC), atualmente explorando IA Generativa, RAG e LangChain4j.",
   "experience": [
     {
+      "role": "Engenheiro de Software",
+      "company": "Cruzeiro do Sul Educacional",
+      "location": "São Paulo, Brasil · Remoto",
+      "start": "02/2026",
+      "end": "",
+      "items": [
+        "Jornada Financeira: integração de sistemas críticos e automação de processos com IA.",
+        "Microsserviços em Java/Spring Boot e Kafka garantindo a sincronia financeira entre o SIAA e o TOTVS RM, com alta rastreabilidade.",
+        "Qualidade de código com JUnit, Spock e Sonar.",
+        "CI/CD com Azure DevOps.",
+        "Automação com IA: criação de skills no Claude Code (Spec-Driven Development) para buscas no Grafana/Loki, documentação de GMUD e abertura de PRs.",
+        "Atendimento de chamados complexos, da análise de causa raiz à transformação de falhas recorrentes em melhorias definitivas na arquitetura."
+      ]
+    },
+    {
       "role": "Engenheiro de Desenvolvimento de Software",
       "company": "TAP Air Portugal",
       "location": "Lisboa, Portugal",
       "start": "2022",
-      "end": "",
+      "end": "01/2026",
       "items": [
         "Manutenção e melhoria de sistemas legados e projetos web (front-end e back-end).",
         "Sistema Financeiro – controle de pagamentos.",
         "Migração de sistema de Java 7 para Java 11 usando Grails e Groovy.",
         "Desenvolvimento de microsserviços e projeto de importação de dados com MuleSoft.",
-        "FileNet – WorkFlow com Java 6, 7, 8, 11 e 22."
+        "FileNet – WorkFlow com Java 6, 7, 8, 11 e 22.",
+        "CI/CD."
       ]
     },
     {
