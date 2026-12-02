@@ -69,17 +69,33 @@
   "summary": "Optimistic professional (Developer and Analyst) who truly enjoys working with people. Teamwork in pursuit of the best results and reaching daily goals is what motivates me most. Over 20 years of experience as a Developer and Analyst on projects using Java Spring Boot (MVC), Angular, React, JavaScript, jQuery, Bootstrap, PHP and C# Asp.net (MVC), currently exploring Generative AI, RAG and LangChain4j.",
   "experience": [
     {
+      "role": "Software Engineer",
+      "company": "Cruzeiro do Sul Educacional",
+      "location": "São Paulo, Brazil · Remote",
+      "start": "02/2026",
+      "end": "",
+      "items": [
+        "Financial Journey team: integrating critical systems and automating processes with AI.",
+        "Java/Spring Boot and Kafka microservices keeping financial data in sync between SIAA and TOTVS RM, with full traceability.",
+        "Code quality with JUnit, Spock and Sonar.",
+        "CI/CD with Azure DevOps.",
+        "AI automation: built Claude Code skills (Spec-Driven Development) to automate Grafana/Loki searches, change-request (GMUD) documentation and pull request creation.",
+        "Handling complex support tickets, from root cause analysis to turning recurring failures into permanent architecture improvements."
+      ]
+    },
+    {
       "role": "Software Development Engineer",
       "company": "TAP Air Portugal",
       "location": "Lisbon, Portugal",
       "start": "2022",
-      "end": "",
+      "end": "01/2026",
       "items": [
         "Maintenance and improvement of legacy systems and web projects (front-end and back-end).",
         "Financial System – payment control.",
         "Migrated a system from Java 7 to Java 11 using Grails and Groovy.",
         "Built microservices and a data import project with MuleSoft.",
-        "FileNet – WorkFlow with Java 6, 7, 8, 11 and 22."
+        "FileNet – WorkFlow with Java 6, 7, 8, 11 and 22.",
+        "CI/CD."
       ]
     },
     {
